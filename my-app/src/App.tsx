@@ -451,7 +451,7 @@ function App(){
   // </div>
 
   // №1
-  const arr = ['a','b','c','d','e']
+  const arr = ['a','b','c','d','e','d']
   const res = arr.map(function(item) {
     return <li>{item}</li>
   })
